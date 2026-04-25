@@ -1,0 +1,27 @@
+
+body {
+     font-family: 'Montserrat', sans-serif; 
+    }
+
+h1, h2, .font-serif { 
+    font-family: 'Playfair Display', serif; 
+}
+
+.bg-skin-gradient {
+    background: linear-gradient(135deg, #fce4ec 0%, #fff1f2 50%, #fef3c7 100%);
+}
+
+
+@keyframes marquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+.animate-marquee {
+    display: flex;
+    width: max-content;
+    animation: marquee 20s linear infinite;
+}
+
+.shape-blob {
+    border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+}
